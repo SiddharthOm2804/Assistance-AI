@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "assistant-ui": {
+      "source": "assistant-ui/skills",
+      "sourceType": "github",
+      "skillPath": "assistant-ui/skills/assistant-ui/SKILL.md",
+      "computedHash": "65ced21e17ac905e3e89781931932843eb8d40a9f257ce2e6ff7adda6ea77671"
+    },
+    "cloud": {
+      "source": "assistant-ui/skills",
+      "sourceType": "github",
+      "skillPath": "assistant-ui/skills/cloud/SKILL.md",
+      "computedHash": "e7c15b27a2196cd1442f38be770e7c358e3cc58b29756ae341a4f191ad4c616b"
+    },
+    "copilots": {
+      "source": "assistant-ui/skills",
+      "sourceType": "github",
+      "skillPath": "assistant-ui/skills/copilots/SKILL.md",
+      "computedHash": "5132b4dd5057aa2b4bbf6ea33fe213613b3fc58cebb8900017281e9461db2a4c"
+    }
+  }
+}

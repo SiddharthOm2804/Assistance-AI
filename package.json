@@ -12,6 +12,7 @@
     "lint:fix": "oxlint --fix && oxfmt"
   },
   "dependencies": {
+    "@ai-sdk/google": "^4.0.43",
     "@ai-sdk/openai": "^4.0.34",
     "@assistant-ui/react": "latest",
     "@assistant-ui/react-ai-sdk": "latest",
